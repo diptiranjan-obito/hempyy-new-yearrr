@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#05060f" />
+  <meta name="description" content="The Saturn Expedition: a New Year 2027 space adventure." />
+  <title>The Saturn Expedition</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Three.js is loaded from a pinned CDN version. No build step is required. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- The 3D canvas is inserted here by js/engine.js -->
+  <div id="app"></div>
+
+  <!-- Heads-up display: pointer-events pass through to the canvas except on buttons -->
+  <div id="hud" class="hud">
+    <header class="hud-title">
+      <p class="hud-kicker">Mission Transmission · 2027</p>
+      <h1>The Saturn Expedition</h1>
+    </header>
+
+    <footer class="hud-footer">
+      <button id="begin-btn" class="btn btn-primary" type="button">Begin</button>
+      <p class="hud-hint">Drag or swipe to look around · Arrow keys on desktop</p>
+    </footer>
+  </div>
+
+  <!-- Shown only if WebGL is unavailable -->
+  <div id="error" class="hud-error" hidden></div>
+
+  <!-- Debug overlay: open the page with ?debug to see FPS and quality -->
+  <div id="debug" class="hud-debug" hidden></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
